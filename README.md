@@ -4,13 +4,13 @@
 
 LungeVisuals объединяет мод для Fabric и лаунчер для Windows. Настраивай внешний вид игры, собирай собственный HUD и управляй сборками из одного приложения.
 
-[Личный кабинет](https://flat-credit-ee44lungevisuals-license.alexei202defes.workers.dev/) · [Скачать лаунчер](https://github.com/Zerg20212/LungeVisuals-launcher/releases/latest) · [Все версии](https://github.com/Zerg20212/LungeVisuals-launcher/releases) · [Сообщить о проблеме](https://github.com/Zerg20212/LungeVisuals-launcher/issues)
+[Личный кабинет](https://flat-credit-ee44lungevisuals-license.alexei202defes.workers.dev/) · [Скачать лаунчер](https://flat-credit-ee44lungevisuals-license.alexei202defes.workers.dev/download) · [Portable ZIP](https://flat-credit-ee44lungevisuals-license.alexei202defes.workers.dev/portable) · [Все версии](https://github.com/Zerg20212/LungeVisuals-launcher/releases) · [Сообщить о проблеме](https://github.com/Zerg20212/LungeVisuals-launcher/issues)
 
 ## Установка
 
-1. Открой страницу последнего релиза и скачай `LungeVisuals-Setup.exe`.
+1. Нажми [Скачать лаунчер](https://flat-credit-ee44lungevisuals-license.alexei202defes.workers.dev/download), чтобы получить установщик.
 2. Выбери папку установки. Для установки в папку пользователя права администратора не нужны.
-3. Зарегистрируйся в личном кабинете. Открой «Доступ» в лаунчере и войди с тем же логином и паролем. Первый вход привяжет аккаунт к установке Windows. Оставь лаунчер открытым во время игры.
+3. Зарегистрируйся в личном кабинете. Запусти лаунчер и войди с тем же логином и паролем. Первый вход привяжет аккаунт к установке Windows. Оставь лаунчер открытым во время игры.
 4. Выбери вход через Microsoft во внешнем браузере или локальный профиль по нику.
 5. Во вкладке версий создай экземпляр LungeVisuals и выбери Minecraft.
 6. Нажми «Играть». Лаунчер подготовит Java, Minecraft, Fabric и необходимые файлы.
@@ -49,7 +49,7 @@ Plasmo Voice и Wall Jump входят в комплект. Их парамет�
 
 ## Доступ к функциям
 
-Ключ можно активировать на сайте или в разделе «Доступ» лаунчера. В личном кабинете видны хеш идентификатора установки Windows и срок подписки. При переходе с 0.7.6 войди на той же Windows, чтобы сохранить доступ. Для запуска и продления подтверждения нужен интернет.
+Активировать ключ можно только на сайте в разделе «Подписка». В личном кабинете видны хеш идентификатора установки Windows и срок подписки. При переходе с 0.7.6 войди на той же Windows, чтобы сохранить доступ. Для запуска и продления подтверждения нужен интернет.
 
 В разделе «Безопасность» можно сменить пароль и подключить 2FA. Отсканируй QR-код через Google Authenticator, введи один код и при следующем входе дождись нового. Вход Minecraft настраивается отдельно на вкладке «Аккаунт».
 
