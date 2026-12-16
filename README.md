@@ -6,6 +6,12 @@ LungeVisuals объединяет мод для Fabric и лаунчер для 
 
 [Личный кабинет](https://lungevisuals.ru/) · [Скачать лаунчер](https://lungevisuals.ru/download) · [Portable ZIP](https://lungevisuals.ru/portable) · [Все версии](https://github.com/Zerg20212/LungeVisuals-launcher/releases) · [Сообщить о проблеме](https://github.com/Zerg20212/LungeVisuals-launcher/issues)
 
+## Мастерская и сообщество
+
+В [мастерской](https://lungevisuals.ru/#workshop) выбери косметику для профиля и клиента. После выбора перезапусти игру через лаунчер. В [сообществе](https://lungevisuals.ru/#community) есть публичные темы, а в [работах игроков](https://lungevisuals.ru/#files) можно поделиться конфигами, ресурспаками, плащами и моделями. Модели и плащи проходят модерацию.
+
+В главном меню игры кнопка «Аккаунты» меняет локальный ник для следующего входа. Microsoft-профиль выбирается в лаунчере. Для значка LV оба игрока должны включить «Значки LV». При этом клиенты отправляют временные хеши пар игровых UUID сервису LungeVisuals.
+
 ## Установка
 
 1. Нажми [Скачать лаунчер](https://lungevisuals.ru/download), чтобы получить установщик.
