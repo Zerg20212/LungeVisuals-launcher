@@ -4,11 +4,11 @@
 
 LungeVisuals объединяет мод для Fabric и лаунчер для Windows. Настраивай внешний вид игры, собирай собственный HUD и управляй сборками из одного приложения.
 
-[Личный кабинет](https://flat-credit-ee44lungevisuals-license.alexei202defes.workers.dev/) · [Скачать лаунчер](https://flat-credit-ee44lungevisuals-license.alexei202defes.workers.dev/download) · [Portable ZIP](https://flat-credit-ee44lungevisuals-license.alexei202defes.workers.dev/portable) · [Все версии](https://github.com/Zerg20212/LungeVisuals-launcher/releases) · [Сообщить о проблеме](https://github.com/Zerg20212/LungeVisuals-launcher/issues)
+[Личный кабинет](https://lungevisuals.ru/) · [Скачать лаунчер](https://lungevisuals.ru/download) · [Portable ZIP](https://lungevisuals.ru/portable) · [Все версии](https://github.com/Zerg20212/LungeVisuals-launcher/releases) · [Сообщить о проблеме](https://github.com/Zerg20212/LungeVisuals-launcher/issues)
 
 ## Установка
 
-1. Нажми [Скачать лаунчер](https://flat-credit-ee44lungevisuals-license.alexei202defes.workers.dev/download), чтобы получить установщик.
+1. Нажми [Скачать лаунчер](https://lungevisuals.ru/download), чтобы получить установщик.
 2. Выбери папку установки. Для установки в папку пользователя права администратора не нужны.
 3. Зарегистрируйся в личном кабинете. Запусти лаунчер и войди с тем же логином и паролем. Первый вход привяжет аккаунт к установке Windows. Оставь лаунчер открытым во время игры.
 4. Выбери вход через Microsoft во внешнем браузере или локальный профиль по нику.
